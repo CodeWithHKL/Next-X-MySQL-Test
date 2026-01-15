@@ -1,0 +1,20 @@
+/* styles/globals.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Takes full height of screen */
+}
+
+main {
+  flex: 1; /* Grows to push the footer down */
+}

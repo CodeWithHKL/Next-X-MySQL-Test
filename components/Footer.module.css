@@ -1,0 +1,6 @@
+.footer {
+  padding: 2rem;
+  background: #f4f4f4;
+  text-align: center;
+  margin-top: auto; /* Useful for sticky footers */
+}

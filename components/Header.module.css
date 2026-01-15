@@ -1,0 +1,17 @@
+.header {
+  padding: 1rem 2rem;
+  background: #333;
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
